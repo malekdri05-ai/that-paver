@@ -1,0 +1,6 @@
+{
+  "name": "That Pavers",
+  "description": "Premium hardscaping and interlocking paving stone installation based in San Diego, CA. Specializing in driveways, pool decks, custom drainage systems, and synthetic lawns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
